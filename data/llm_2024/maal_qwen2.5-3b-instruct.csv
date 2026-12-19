@@ -1,0 +1,13 @@
+felt,gruppe,n_facit,rigtig,ci95,rigtig_naar_besvaret,n_uden_facit,tal_uden_facit,precision,recall,f1,opfylder_krav
+aarets_resultat,B,150,0.847,"[0.78, 0.90]",0.847,0,0,1.0,1.0,1.0,False
+aarets_resultat,B-mikro,150,0.867,"[0.80, 0.91]",0.867,0,0,1.0,1.0,1.0,False
+aarets_resultat,C,70,0.129,"[0.07, 0.23]",0.129,0,0,1.0,1.0,1.0,False
+egenkapital,B,150,0.887,"[0.83, 0.93]",0.887,0,0,1.0,1.0,1.0,False
+egenkapital,B-mikro,150,0.867,"[0.80, 0.91]",0.867,0,0,1.0,1.0,1.0,False
+egenkapital,C,70,0.143,"[0.08, 0.24]",0.143,0,0,1.0,1.0,1.0,False
+gns_ansatte,B,150,0.92,"[0.87, 0.95]",0.993,0,0,1.0,0.927,0.962,False
+gns_ansatte,B-mikro,4,0.75,"[0.30, 0.95]",0.75,146,21,0.16,1.0,0.276,False
+gns_ansatte,C,64,0.625,"[0.50, 0.73]",0.645,6,2,0.969,0.969,0.969,False
+omsaetning,B,28,0.929,"[0.77, 0.98]",0.929,122,97,0.224,1.0,0.366,False
+omsaetning,B-mikro,48,0.938,"[0.83, 0.98]",0.938,102,84,0.364,1.0,0.533,False
+omsaetning,C,48,0.208,"[0.12, 0.34]",0.208,22,22,0.686,1.0,0.814,False

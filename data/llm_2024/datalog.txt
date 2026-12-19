@@ -1,0 +1,17 @@
+2026-12-18 13:08 UTC  Udtræksstikprøve: 370 rapporter ({'B': 150, 'B-mikro': 150, 'C': 70}), regnskabsår 2024.
+2026-12-18 13:08 UTC  Facit: XBRL (XML, XHTML-fallback), nuværende og forrige periode, koncern/moder gemt.
+2026-12-18 13:26 UTC  Udtræksstikprøve: 370 rapporter ({'B': 150, 'B-mikro': 150, 'C': 70}), regnskabsår 2024.
+2026-12-18 13:26 UTC  Facit: XBRL (XML, XHTML-fallback), nuværende og forrige periode, koncern/moder gemt.
+2026-12-18 13:28 UTC  Udtræksstikprøve: 370 rapporter ({'B': 150, 'B-mikro': 150, 'C': 70}), regnskabsår 2024.
+2026-12-18 13:28 UTC  Facit: XBRL (XML, XHTML-fallback), nuværende og forrige periode, koncern/moder gemt.
+2026-12-18 13:34 UTC  Udtræksstikprøve: 370 rapporter ({'B': 150, 'B-mikro': 150, 'C': 70}), regnskabsår 2024.
+2026-12-18 13:34 UTC  Facit: XBRL (XML, XHTML-fallback), nuværende og forrige periode, koncern/moder gemt.
+2026-12-18 13:38 UTC  Udtræksstikprøve: 370 rapporter ({'B': 150, 'B-mikro': 150, 'C': 70}), regnskabsår 2024.
+2026-12-18 13:38 UTC  Facit: XBRL (XML, XHTML-fallback), nuværende og forrige periode, koncern/moder gemt.
+2026-12-18 13:40 UTC  Udtræksstikprøve: 370 rapporter ({'B': 150, 'B-mikro': 150, 'C': 70}), regnskabsår 2024.
+2026-12-18 13:40 UTC  Facit: XBRL (XML, XHTML-fallback), nuværende og forrige periode, koncern/moder gemt.
+2026-12-18 13:45 UTC  Udtræksstikprøve: 370 rapporter ({'B': 150, 'B-mikro': 150, 'C': 70}), regnskabsår 2024.
+2026-12-18 13:46 UTC  Facit: XBRL (XML, XHTML-fallback), nuværende og forrige periode, koncern/moder gemt.
+2026-12-18 13:48 UTC  Udtræksstikprøve: 370 rapporter ({'B': 150, 'B-mikro': 150, 'C': 70}), regnskabsår 2024.
+2026-12-18 13:49 UTC  Facit: XBRL (XML, XHTML-fallback), nuværende og forrige periode, koncern/moder gemt.
+2026-12-18 14:13 UTC  LLM-udtræk: qwen2.5-3b-instruct, 370 rapporter kørt (TEST_N=None).

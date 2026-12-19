@@ -1,0 +1,16 @@
+# Versions from the environment the notebooks were run in (Python 3.12.16, Windows, RTX 3060 Ti).
+# torch: the GPU build was installed from the PyTorch CUDA index (2.16.0+cu132), e.g.
+#   pip install torch==2.16.0 --index-url https://download.pytorch.org/whl/cu132
+# A plain "pip install torch" on Windows gives the CPU build.
+torch==2.16.0
+transformers==5.27.1
+accelerate==1.16.0
+huggingface-hub==2.8.0
+pandas==3.1.2
+numpy==2.5.5
+pyarrow==26.0.1
+requests==2.34.2
+beautifulsoup4==4.15.0
+lxml==6.2.1
+openpyxl==3.1.5
+ipykernel==7.4.0

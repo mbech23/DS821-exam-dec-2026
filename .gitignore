@@ -1,0 +1,18 @@
+# Python / Jupyter
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.venv/
+.env
+
+# Hugging Face model cache (models are downloaded from the Hub)
+hf_cache/
+
+# Test run with 6 reports (superseded by the full run)
+data/llm_2024/raa_*_test.jsonl
+
+# Duplicate copy of files already in data/ (plus the old 6-report test run)
+ds821-eksamen/
+
+# Internal project notes for the coding assistant
+CLAUDE.md
