@@ -28,6 +28,9 @@ Comments, outputs and file names in the notebooks are in Danish.
 - Draws a sample stratified by reporting class: 150 class B and 150 class B micro from the panel, plus 70 class C from a
   supplementary random draw outside the panel.
 
+Sections: [A] setup, [A2] seed test and log, [C]–[C2] panel and panel requirement, [D]–[E] text download and corpus,
+[F]–[F2] XBRL ground truth, [G] stratified sample, [H1]–[H3] supplementary class C draw.
+
 ### Notebook 02: text, ground truth, LLM extraction, evaluation, hand check
 
 - Light text cleaning (Unicode NFKC and whitespace).
@@ -38,6 +41,10 @@ Comments, outputs and file names in the notebooks are in Danish.
   group/parent, wrong field, unit) and credit flags (loss, negative equity).
 - Hand check of numbers without ground truth and a sample of errors.
 
+Sections: [A] parameters, [B] load and clean, [C] ground truth, [D] context, [E] model and prompt, [F] extraction run,
+[G] comparison with ground truth, [H]/[H2] metrics, [I] hand-check sheet, [K] read hand check, [L] check of companies
+with two XHTML versions.
+
 ## Data files in the repository
 
 | File | Contents |
@@ -45,7 +52,7 @@ Comments, outputs and file names in the notebooks are in Danish.
 | `data/stikproeve_todo.parquet` | Panel: one row per company and year with publication date and URLs to the XHTML and XBRL files |
 | `data/udtraek_stikproeve_2024.parquet` | Sample of 300 class B and B micro reports for 2024: report text and XBRL figures from notebook 01 |
 | `data/udtraek_stikproeve_C_2024.parquet` | Sample of 70 class C reports for 2024: report text and XBRL figures |
-| `data/c_kandidater_2024.parquet` | 5,707 randomly drawn 2024 reports outside the panel that were screened for class C (URLs only) |
+| `data/c_kandidater_2024.parquet` | 5,707 randomly drawn 2024 reports outside the panel (candidates for class C, URLs only). 5,686 were screened before 70 class C reports were found. |
 | `data/llm_2024/facit_2024.parquet` | Ground truth per report: current and previous year, alternative dimension (group/parent) and source |
 | `data/llm_2024/prove_2024.parquet` | The 370 reports with ground truth, language, token counts and the context sent to the model |
 | `data/llm_2024/raa_qwen2.5-3b-instruct.jsonl` | Raw model answers, one line per report, with run time in seconds |
