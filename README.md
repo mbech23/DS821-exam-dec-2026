@@ -43,7 +43,7 @@ Sections: [A] setup, [A2] seed test and log, [C]–[C2] panel and panel requirem
 
 Sections: [A] parameters, [B] load and clean, [C] ground truth, [D] context, [E] model and prompt, [F] extraction run,
 [G] comparison with ground truth, [H]/[H2] metrics, [I] hand-check sheet, [K] read hand check, [L] check of companies
-with two XHTML versions.
+with two XHTML versions, [M] share of reports stating amounts in thousands (tkr).
 
 ## Data files in the repository
 
