@@ -22,8 +22,8 @@ Comments, outputs and file names in the notebooks are in Danish.
 
 - Queries the Danish Business Authority's public index of annual reports (Erhvervsstyrelsen, `distribution.virk.dk`).
 - Builds a panel of companies that file inline XBRL (XHTML). The panel was originally built for another purpose and is
-  reused as a data source. The panel requirement excludes start-ups and companies that have ceased, which introduces
-  selection bias.
+  reused as a data source. The panel requirement excludes young companies and companies without regular XHTML filings,
+  which introduces selection bias.
 - Downloads the report text and extracts XBRL ground truth for 2024.
 - Draws a sample stratified by reporting class: 150 class B and 150 class B micro from the panel, plus 70 class C from a
   supplementary random draw outside the panel.
@@ -39,7 +39,7 @@ Sections: [A] setup, [A2] seed test and log, [C]–[C2] panel and panel requirem
 - Extraction with Qwen2.5-3B-Instruct via `transformers.pipeline` (fp16, greedy decoding, JSON output).
 - Evaluation: share correct with Wilson 95 % intervals, precision/recall/F1, error types (sign, previous year,
   group/parent, wrong field, unit) and credit flags (loss, negative equity).
-- Hand check of numbers without ground truth and a sample of errors.
+- Hand check of 75 cases: missed negative equities, numbers without ground truth and a sample of errors.
 
 Sections: [A] parameters, [B] load and clean, [C] ground truth, [D] context, [E] model and prompt, [F] extraction run,
 [G] comparison with ground truth, [H]/[H2] metrics, [I] hand-check sheet, [K] read hand check, [L] check of companies
@@ -67,6 +67,8 @@ The full text corpus from notebook 01 (all panel years) is not included. It can 
 ## Running the code
 
 The notebooks are saved with their outputs, so the results can be read without running anything.
+Section [M] in notebook 02 was run separately after the main run; its output is saved in the notebook, but the cell has
+no execution count.
 
 To run them:
 
